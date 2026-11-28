@@ -42,6 +42,14 @@
   .chip { display: inline-flex; align-items: center; gap: .35rem; padding: .15rem .2rem .15rem .55rem; border: 1px solid #444; border-radius: 999px; font-size: 12px; }
   .chip button { padding: .1rem .45rem; font-size: 11px; border-radius: 999px; }
   button.hidech { padding: .3rem .7rem; font-size: 12px; margin-left: .4rem; } button.hidech:hover { color: #e57373; border-color: #e57373; }
+  @media (min-width: 601px) { /* keep the first row to one line: the watch-time text shrinks instead of wrapping */
+    header { flex-wrap: nowrap; } header > * { flex: none; }
+    #stats { flex: 1 1 auto; min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; } }
+  .info-pop { display: inline-block; position: relative; font-weight: normal; }
+  .info-pop summary { list-style: none; cursor: pointer; display: inline-block; } .info-pop summary::-webkit-details-marker { display: none; }
+  .info-pop > div { position: absolute; z-index: 20; top: 130%; left: 0; width: 380px; max-height: 70vh; overflow: auto; padding: .6rem; background: #1b1b1b; border: 1px solid #444; border-radius: 8px; box-shadow: 0 8px 24px #000a; font-size: 13px; }
+  .info-pop a { display: block; padding: .3rem .2rem; border-bottom: 1px solid #2a2a2a; color: #ddd; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .info-pop .desc { white-space: pre-wrap; color: #aaa; font-size: 12px; margin: .4rem 0 0; }
   button.io { padding: .3rem .6rem; font-size: 12px; color: #aaa; }
   button.hide { padding: .1rem .45rem; font-size: 11px; margin-left: .4rem; color: #aaa; }
   .done > button { background: #2e7d32; color: #fff; border-color: #2e7d32; }
@@ -248,7 +256,7 @@ async function start() {
   f.group.value = GROUP ? 'channel' : 'none';
   const i = listed.indexOf(chan), go = (d) => link({ channel: listed[i < 0 ? (d > 0 ? 0 : listed.length - 1) : (i + d + listed.length) % listed.length]?.url || '' });
   document.getElementById('prev').href = go(-1); document.getElementById('next').href = go(1);
-  if (chan) document.getElementById('chan').innerHTML = `<span class="chan">${esc(chan.name)} <a class="btn yt" href="${esc(chan.url)}" target="_blank">YouTube ↗</a>
+  if (chan) document.getElementById('chan').innerHTML = `<span class="chan">${esc(chan.name)} <a class="btn yt" href="${esc(chan.url)}" target="_blank">YouTube ↗</a>${chanInfo(data.channels?.[chan.url])}
     <span class="sub">${esc(chan.list[0].handle || '')} · ${num(chan.list[0].subscribers)} subs · ${i + 1} of ${listed.length}</span> <button class="hidech" onclick="hideChannel('${esc(chan.url)}')">${HID[chan.url] ? 'Unhide this channel' : '🚫 Hide this channel'}</button></span>`;
   const up = document.getElementById('updated');
   up.title = data.updated ? `Stats updated ${day(data.updated)}. Hover a number to see its history.` : '';
@@ -305,6 +313,16 @@ function importHidden() {
 }
 function unhideChannel(url) { delete HID[url]; save(); location.reload(); }
 function unhideAll() { if (!confirm('Unhide all channels?')) return; for (const k in HID) delete HID[k]; save(); location.reload(); }
+// Channel's other links (Instagram, X, TikTok…) and About text, saved in case YouTube takes the channel down.
+function chanInfo(c) {
+  if (!c) return '';
+  const n = c.links?.length || 0;
+  return ` <details class="info-pop"><summary class="btn yt">${n ? `Links (${n})` : 'About'} ▾</summary><div>`
+    + (n ? c.links.map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.title)} <span class="sub">${esc(l.url.replace(/^https?:\/\/(www\.)?/, ''))}</span></a>`).join('') : '<p class="sub">No other links on this channel.</p>')
+    + ([c.handle, c.country, c.joined].filter(Boolean).length ? `<p class="sub">${[c.handle, c.country, c.joined].filter(Boolean).map(esc).join(' · ')}</p>` : '')
+    + (c.description ? `<p class="desc">${esc(c.description)}</p>` : '')
+    + `<p class="sub">Saved ${esc(c.checked || '')}</p></div></details>`;
+}
 function hideChannel(url) {
   if (HID[url]) delete HID[url]; else HID[url] = true;
   save();

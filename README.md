@@ -1,6 +1,6 @@
 # Draconia
 
-**Every Draconia Malfoy (Malfoid, female Draco Malfoy) video on YouTube, in one list.** About 4,700 AI-made fan films, music videos, comic dubs and shorts from 464 channels, with views, likes, comments and length. Mark what you watched, hide what you don't want, and see how many hours are left.
+**Every Draconia Malfoy (Malfoid, female Draco Malfoy) video on YouTube, in one list.** 7,500+ AI-made fan films, music videos, comic dubs and shorts from 500+ channels, with views, likes, comments and length. Mark what you watched, hide what you don't want, and see how many hours are left.
 
 **Live:** https://p32929.github.io/draconia/
 

@@ -271,6 +271,8 @@ async function start() {
       + (hc.length > 1 ? ' <button class="io" onclick="unhideAll()">Unhide all</button>' : '');
   }
   build();
+  // Back from a reload (hide, unhide, import): the list is only as tall as it is now, so scroll once it is built.
+  if (sessionStorage.getItem('scrollY')) { scrollTo(0, +sessionStorage.getItem('scrollY')); sessionStorage.removeItem('scrollY'); }
   addEventListener('scroll', () => requestAnimationFrame(draw), { passive: true });
   addEventListener('resize', build);
 }
@@ -326,7 +328,8 @@ function chanInfo(c) {
 function hideChannel(url) {
   if (HID[url]) delete HID[url]; else HID[url] = true;
   save();
-  location.href = './'; // back to the home page
+  // Channel page: leave it, keeping sort, tab and grouping. Otherwise reload in place, which keeps the query and scroll.
+  if (Q.get('channel')) location.href = link({ channel: '' }); else { sessionStorage.setItem('scrollY', scrollY); location.reload(); }
 }
 async function refreshStats() {
   const b = document.getElementById('ref');

@@ -1,6 +1,6 @@
 # Draconia
 
-**Every Draconia Malfoy (Malfoid, female Draco Malfoy) video on YouTube, in one list.** 7,500+ AI-made fan films, music videos, comic dubs and shorts from 500+ channels, with views, likes, comments and length. Mark what you watched, hide what you don't want, and see how many hours are left.
+**Every Draconia Malfoy (Malfoid, female Draco Malfoy) video on YouTube, in one list.** 5,500+ AI-made fan films, music videos, comic dubs and shorts from 500+ channels, with views, likes, comments and length. Mark what you watched, hide what you don't want, and see how many hours are left.
 
 **Live:** https://p32929.github.io/draconia/
 
@@ -34,7 +34,7 @@ So I made one page with all of them. It shows every video with its numbers, lets
 
 ## Features
 
-1. **About 4,700 videos from 464 channels**, each with thumbnail, length, upload date, views, likes, comments and like rate.
+1. **5,500+ videos from 500+ channels**, each with thumbnail, length, upload date, views, likes, comments and like rate.
 2. **Sort** by most views, most likes, best like rate, most comments, newest, oldest, shortest, longest or biggest channel.
 3. **Tabs:** All, Not watched, Watched and Hidden, each with a count.
 4. **One channel at a time:** type a channel name or @handle in the Channel box and pick it (each shows its total views, likes and comments), or click any channel name. ◀ ▶ go to the previous or next channel.

@@ -71,6 +71,14 @@
     button.x { margin-left: -.3rem; }
     .s { margin-right: .5rem; } .as { display: none; }
   }
+  /* Import dialog: dimmed backdrop + centered panel, matching the dark theme. */
+  .modal-bg { position: fixed; inset: 0; z-index: 50; background: #000b; display: flex; align-items: center; justify-content: center; padding: 1rem; }
+  .modal { width: 380px; max-width: 100%; box-sizing: border-box; background: #1b1b1b; border: 1px solid #444; border-radius: 8px; box-shadow: 0 8px 24px #000a; padding: 1rem 1.1rem; }
+  .modal h3 { margin: 0 0 .5rem; font-size: 1.1rem; color: #fff; }
+  .modal p { margin: 0 0 1rem; color: #aaa; font-size: 13px; }
+  .modal .acts { display: flex; flex-wrap: wrap; gap: .5rem; justify-content: flex-end; }
+  .modal button.merge { background: #2e7d32; color: #fff; border-color: #2e7d32; }
+  .modal button.replace { color: #e57373; border-color: #e57373; }
 </style></head><body>
 <header>
   <h1><a href="./">Draconia</a> <small id="count"></small></h1>
@@ -333,17 +341,48 @@ function importData() {
     let x;
     try { x = JSON.parse(await file.text()); if (!x.hidden && !x.removed && !x.watched) throw 0; }
     catch { return alert('That file is not a Draconia export.'); }
-    const merge = confirm('Import: OK = merge with what is already on this device, Cancel = replace everything on this device.');
-    if (merge) { Object.assign(HID, x.hidden || {}); Object.assign(REMOVED, x.removed || {}); }
-    else { for (const k in HID) delete HID[k]; Object.assign(HID, x.hidden || {}); for (const k in REMOVED) delete REMOVED[k]; Object.assign(REMOVED, x.removed || {}); }
-    save();
-    const impWatched = Object.keys(x.watched || {});
-    await setWatchedIds(merge ? new Set([...Object.keys(WATCHED), ...impWatched]) : new Set(impWatched));
-    if (x.cw !== undefined) { CLICKWATCH = !!x.cw; localStorage.setItem('cw', CLICKWATCH ? '1' : ''); document.querySelector('form').cw.checked = CLICKWATCH; }
-    alert('Import complete.');
-    recomputeVids(); renderHidList(); build();
+    showImportDialog(x);
   };
   input.click();
+}
+// Apply an import: merge keeps this device's data and adds the imported on top; replace swaps it out. Then persist and re-render.
+async function applyImport(x, merge) {
+  if (merge) { Object.assign(HID, x.hidden || {}); Object.assign(REMOVED, x.removed || {}); }
+  else { for (const k in HID) delete HID[k]; Object.assign(HID, x.hidden || {}); for (const k in REMOVED) delete REMOVED[k]; Object.assign(REMOVED, x.removed || {}); }
+  save();
+  const impWatched = Object.keys(x.watched || {});
+  await setWatchedIds(merge ? new Set([...Object.keys(WATCHED), ...impWatched]) : new Set(impWatched));
+  if (x.cw !== undefined) { CLICKWATCH = !!x.cw; localStorage.setItem('cw', CLICKWATCH ? '1' : ''); document.querySelector('form').cw.checked = CLICKWATCH; }
+  alert('Import complete.');
+  recomputeVids(); renderHidList(); build();
+}
+// Styled Import dialog: Merge (primary), Replace (destructive), Cancel (does nothing). Backdrop click / Escape / Cancel all dismiss and change nothing.
+function showImportDialog(x) {
+  const n = (o) => Object.keys(o || {}).length, parts = [];
+  if (n(x.hidden)) parts.push(`${n(x.hidden)} hidden channel${n(x.hidden) === 1 ? '' : 's'}`);
+  if (n(x.removed)) parts.push(`${n(x.removed)} crossed-out video${n(x.removed) === 1 ? '' : 's'}`);
+  if (n(x.watched)) parts.push(`${n(x.watched)} watched video${n(x.watched) === 1 ? '' : 's'}`);
+  const summary = parts.length ? 'This file has ' + parts.join(', ') + '.' : 'This file has no data.';
+  const bg = document.createElement('div');
+  bg.className = 'modal-bg';
+  bg.innerHTML = `<div class="modal" role="dialog" aria-modal="true" aria-label="Import your data">
+    <h3>Import your data</h3>
+    <p>${summary}</p>
+    <div class="acts">
+      <button class="merge">Merge</button>
+      <button class="replace">Replace</button>
+      <button class="cancel">Cancel</button>
+    </div></div>`;
+  const close = () => { bg.remove(); removeEventListener('keydown', onKey); };
+  const onKey = (e) => { if (e.key === 'Escape') close(); };
+  const run = (merge) => { close(); applyImport(x, merge); };
+  bg.onclick = (e) => { if (e.target === bg) close(); };
+  bg.querySelector('.merge').onclick = () => run(true);
+  bg.querySelector('.replace').onclick = () => run(false);
+  bg.querySelector('.cancel').onclick = close;
+  addEventListener('keydown', onKey);
+  document.body.appendChild(bg);
+  bg.querySelector('.merge').focus();
 }
 function unhideChannel(url) { delete HID[url]; save(); location.reload(); }
 function unhideAll() { if (!confirm('Unhide all channels?')) return; for (const k in HID) delete HID[k]; save(); location.reload(); }

@@ -90,6 +90,7 @@
     <a class="btn" id="next" title="Next channel">▶</a>
     <label>Group<select name="group" onchange="this.form.submit()">
       <option value="none">No grouping</option><option value="channel">By channel</option></select></label>
+    <label title="When on, clicking a video also marks it watched"><input type="checkbox" name="cw" value="on" onchange="this.form.submit()"> Click = watched</label>
   </form>
   <span class="right"><button class="io" onclick="exportHidden()" title="Copy your hidden channels and crossed-out videos, to import in another browser">Copy hidden</button>
     <button class="io" onclick="importHidden()" title="Paste hidden channels and videos copied from another browser">Import hidden</button></span>
@@ -135,8 +136,8 @@ const SHOWS = { all: 'All', unwatched: 'Not watched', watched: 'Watched', hidden
 const Q = new URLSearchParams(location.search);
 const SORT = SORTS[Q.get('sort')] ? Q.get('sort') : 'views';
 const SHOW = SHOWS[Q.get('show')] ? Q.get('show') : 'all';
-const GROUP = Q.get('group') === 'channel', HIDDENTAB = SHOW === 'hidden';
-const link = (changes) => '?' + new URLSearchParams({ sort: SORT, show: SHOW, group: GROUP ? 'channel' : 'none', channel: Q.get('channel') || '', ...changes });
+const GROUP = Q.get('group') === 'channel', HIDDENTAB = SHOW === 'hidden', CLICKWATCH = Q.get('cw') === 'on';
+const link = (changes) => '?' + new URLSearchParams({ sort: SORT, show: SHOW, group: GROUP ? 'channel' : 'none', channel: Q.get('channel') || '', cw: CLICKWATCH ? 'on' : '', ...changes });
 
 // Hidden channels and crossed-out videos: this browser only. Watched: on the server if there is one, else this browser.
 const store = (k) => JSON.parse(localStorage.getItem(k) || '{}');
@@ -152,11 +153,11 @@ function row(v, i) {
   return `
   <div class="row${WATCHED[v.id] ? ' done' : ''}">
     <span class="n">${i + 1}</span>
-    <a class="th" href="https://www.youtube.com/watch?v=${v.id}" target="_blank">
+    <a class="th" href="https://www.youtube.com/watch?v=${v.id}" target="_blank" onclick="watchOnOpen('${v.id}')">
       <img src="https://i.ytimg.com/vi/${v.id}/mqdefault.jpg" alt="">${v.duration ? `<b>${esc(v.duration)}</b>` : ''}
     </a>
     <div class="info">
-      <a class="t" href="https://www.youtube.com/watch?v=${v.id}" target="_blank" title="${esc(v.title)}">${esc(v.title || v.id)}</a>
+      <a class="t" href="https://www.youtube.com/watch?v=${v.id}" target="_blank" onclick="watchOnOpen('${v.id}')" title="${esc(v.title)}">${esc(v.title || v.id)}</a>
       ${SHOWCHAN ? `<div class="m">${v.channel ? `<a href="${esc(chanHref(v.channelUrl))}">${esc(v.channel)}</a> · ${num(v.subscribers)} subs ${hideBtn(v.channelUrl, HIDDENTAB && HID[v.channelUrl])}` : ''}</div>` : ''}
       <div class="m">${v.uploaded ? `<span title="${esc(v.uploaded)}">${day(v.uploaded)} (${ago(v.uploaded)})</span>` : ''}${lr != null ? ` · ${(lr * 100).toFixed(1)}% liked` : ''}${v.error ? `<span class="err">${esc(v.error)}</span>` : ''}</div>
       <div class="m">${stat('👁', 'Views', 'views', h)}${stat('👍', 'Likes', 'likes', h)}${stat('💬', 'Comments', 'comments', h)}${last ? `<span class="as">as of ${day(last.date)}</span>` : ''}</div>
@@ -257,6 +258,7 @@ async function start() {
   };
   chq.onfocus = () => chq.select();
   f.group.value = GROUP ? 'channel' : 'none';
+  f.cw.checked = CLICKWATCH;
   const i = listed.indexOf(chan), go = (d) => link({ channel: listed[i < 0 ? (d > 0 ? 0 : listed.length - 1) : (i + d + listed.length) % listed.length]?.url || '' });
   document.getElementById('prev').href = go(-1); document.getElementById('next').href = go(1);
   if (chan) document.getElementById('chan').innerHTML = `<span class="chan">${esc(chan.name)} <a class="btn yt" href="${esc(chan.url)}" target="_blank">YouTube ↗</a>${chanInfo(data.channels?.[chan.url])}
@@ -290,6 +292,8 @@ async function toggle(id) {
   }
   drawn = ''; draw(); stats(); counts();
 }
+// Click = watched: opening a video marks it watched too, the same as "Mark watched" (never un-watches).
+function watchOnOpen(id) { if (CLICKWATCH && !WATCHED[id]) toggle(id); }
 function removeVideo(id) {
   if (REMOVED[id]) delete REMOVED[id]; else REMOVED[id] = true;
   save();

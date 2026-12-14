@@ -92,8 +92,8 @@
       <option value="none">No grouping</option><option value="channel">By channel</option></select></label>
     <label title="When on, clicking a video also marks it watched"><input type="checkbox" name="cw" onchange="CLICKWATCH = this.checked; localStorage.setItem('cw', this.checked ? '1' : '')"> Click = watched</label>
   </form>
-  <span class="right"><button class="io" onclick="exportHidden()" title="Copy your hidden channels and crossed-out videos, to import in another browser">Copy hidden</button>
-    <button class="io" onclick="importHidden()" title="Paste hidden channels and videos copied from another browser">Import hidden</button></span>
+  <span class="right"><button class="io" onclick="exportData()" title="Download your hidden channels, crossed-out and watched videos to move to another device">Export</button>
+    <button class="io" onclick="importData()" title="Load hidden channels, crossed-out and watched videos from a file exported on another device">Import</button></span>
 </div>
 <div id="hidlist" hidden></div>
 <div id="list"><div class="skel"><div class="row"><span class="th"></span><span class="info"></span><span class="btn1"></span><span class="btn2"></span></div><div class="row"><span class="th"></span><span class="info"></span><span class="btn1"></span><span class="btn2"></span></div><div class="row"><span class="th"></span><span class="info"></span><span class="btn1"></span><span class="btn2"></span></div><div class="row"><span class="th"></span><span class="info"></span><span class="btn1"></span><span class="btn2"></span></div><div class="row"><span class="th"></span><span class="info"></span><span class="btn1"></span><span class="btn2"></span></div><div class="row"><span class="th"></span><span class="info"></span><span class="btn1"></span><span class="btn2"></span></div><div class="row"><span class="th"></span><span class="info"></span><span class="btn1"></span><span class="btn2"></span></div><div class="row"><span class="th"></span><span class="info"></span><span class="btn1"></span><span class="btn2"></span></div><div class="row"><span class="th"></span><span class="info"></span><span class="btn1"></span><span class="btn2"></span></div><div class="row"><span class="th"></span><span class="info"></span><span class="btn1"></span><span class="btn2"></span></div><div class="row"><span class="th"></span><span class="info"></span><span class="btn1"></span><span class="btn2"></span></div><div class="row"><span class="th"></span><span class="info"></span><span class="btn1"></span><span class="btn2"></span></div></div></div><p class="sub" id="empty" hidden>Nothing here.</p>
@@ -145,7 +145,16 @@ const store = (k) => JSON.parse(localStorage.getItem(k) || '{}');
 const HID = store('hiddenChannels'), REMOVED = store('removedVideos');
 const save = () => { localStorage.setItem('hiddenChannels', JSON.stringify(HID)); localStorage.setItem('removedVideos', JSON.stringify(REMOVED)); };
 const off = (v) => HID[v.channelUrl] || REMOVED[v.id];
-let SERVER = false, WATCHED = {}, SCOPE = [], VIDS = [], SHOWCHAN = true;
+let SERVER = false, WATCHED = {}, SCOPE = [], VIDS = [], SHOWCHAN = true, channels = [];
+function recomputeVids() { VIDS = SCOPE.filter(v => HIDDENTAB ? off(v) : !off(v) && (SHOW === 'all' || (SHOW === 'watched') === !!WATCHED[v.id])); }
+function renderHidList() {
+  if (!HIDDENTAB) return;
+  const hl = document.getElementById('hidlist'), hc = channels.filter(c => HID[c.url]);
+  hl.hidden = false;
+  hl.innerHTML = `<span class="sub">${hc.length ? `Hidden channels (${hc.length}):` : 'No hidden channels.'}</span>` + hc.map(c =>
+    `<span class="chip"><a href="${esc(chanHref(c.url))}">${esc(c.name)}</a> <span class="sub">${c.list.length}</span><button onclick="unhideChannel('${esc(c.url)}')">Unhide</button></span>`).join('')
+    + (hc.length > 1 ? ' <button class="io" onclick="unhideAll()">Unhide all</button>' : '');
+}
 
 const hideBtn = (url, isHidden) => url ? `<button class="hide" onclick="hideChannel('${esc(url)}')">${isHidden ? 'Unhide channel' : 'Hide channel'}</button>` : '';
 const chanHref = (url) => { const q = new URLSearchParams(location.search); q.set('channel', url); return '?' + q; };
@@ -229,7 +238,7 @@ async function start() {
   WATCHED = w || store('watched');
 
   // Channels, most total views (of our videos) first.
-  const channels = [...Map.groupBy(data.videos, v => v.channelUrl || '').entries()]
+  channels = [...Map.groupBy(data.videos, v => v.channelUrl || '').entries()]
     .map(([url, list]) => ({ url, name: list[0].channel || 'Unknown', list, ...Object.fromEntries(['views', 'likes', 'comments'].map(k => [k, list.reduce((t, v) => t + (v.history?.at(-1)?.[k] || 0), 0)])) }))
     .sort((a, b) => b.views - a.views || a.name.localeCompare(b.name));
   const chan = channels.find(c => c.url && c.url === Q.get('channel'));
@@ -239,7 +248,7 @@ async function start() {
   const [, val, dir] = SORTS[SORT];
   const key = (v) => val(v) ?? (dir === 1 ? -Infinity : Infinity);
   SCOPE = [...(chan ? chan.list : data.videos)].sort((a, b) => dir * (key(b) - key(a)) || 0);
-  VIDS = SCOPE.filter(v => HIDDENTAB ? off(v) : !off(v) && (SHOW === 'all' || (SHOW === 'watched') === !!WATCHED[v.id]));
+  recomputeVids();
 
   // Header and controls
   const f = document.querySelector('form');
@@ -269,13 +278,7 @@ async function start() {
   up.innerHTML = (data.updated ? 'Updated ' + ago(data.updated) : 'No stats yet') + (SERVER ? ' <button id="ref" onclick="refreshStats()">Refresh stats</button>' : '');
 
   // Hidden tab: every hidden channel, with a button to unhide it.
-  if (HIDDENTAB) {
-    const hl = document.getElementById('hidlist'), hc = channels.filter(c => HID[c.url]);
-    hl.hidden = false;
-    hl.innerHTML = `<span class="sub">${hc.length ? `Hidden channels (${hc.length}):` : 'No hidden channels.'}</span>` + hc.map(c =>
-      `<span class="chip"><a href="${esc(chanHref(c.url))}">${esc(c.name)}</a> <span class="sub">${c.list.length}</span><button onclick="unhideChannel('${esc(c.url)}')">Unhide</button></span>`).join('')
-      + (hc.length > 1 ? ' <button class="io" onclick="unhideAll()">Unhide all</button>' : '');
-  }
+  renderHidList();
   build();
   // Back from a reload (hide, unhide, import): the list is only as tall as it is now, so scroll once it is built.
   if (sessionStorage.getItem('scrollY')) { scrollTo(0, +sessionStorage.getItem('scrollY')); sessionStorage.removeItem('scrollY'); }
@@ -301,25 +304,46 @@ function removeVideo(id) {
   VIDS.splice(VIDS.findIndex(v => v.id === id), 1); // gone from this view either way (removed, or put back from Hidden)
   build();
 }
-// Move hidden channels and crossed-out videos between browsers as one line of text.
-const CH = 'https://www.youtube.com/channel/';
-async function exportHidden() {
-  const code = JSON.stringify({ c: Object.keys(HID).map(u => u.replace(CH, '')), v: Object.keys(REMOVED) });
-  try { await navigator.clipboard.writeText(code); alert(`Copied ${Object.keys(HID).length} hidden channels and ${Object.keys(REMOVED).length} crossed-out videos.\nOpen the site anywhere, press "Import hidden" and paste.`); }
-  catch { prompt('Copy this text:', code); }
+// Move all of this browser's personal state (hidden channels, crossed-out and watched videos, settings) to another device.
+function exportData() {
+  const data = { app: 'draconia', version: 1, hidden: HID, removed: REMOVED, watched: WATCHED, cw: CLICKWATCH };
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([JSON.stringify(data)], { type: 'application/json' }));
+  a.download = 'draconia-backup.json';
+  a.click();
+  URL.revokeObjectURL(a.href);
 }
-function importHidden() {
-  const text = prompt('Paste the text you copied with "Copy hidden":');
-  if (!text) return;
-  let x;
-  try { x = JSON.parse(text); if (!Array.isArray(x.c) || !Array.isArray(x.v)) throw 0; }
-  catch { return alert('That text is not from "Copy hidden".'); }
-  const before = Object.keys(HID).length + Object.keys(REMOVED).length;
-  for (const c of x.c) HID[String(c).startsWith('http') ? c : CH + c] = true; // added to what this browser already hides
-  for (const v of x.v) REMOVED[v] = true;
-  save();
-  alert(`Imported. ${Object.keys(HID).length + Object.keys(REMOVED).length - before} new items hidden.`);
-  location.reload();
+// Watched is server-backed when there is a server: bring it to exactly `ids` using the same toggle endpoint the Mark-watched button uses.
+async function setWatchedIds(ids) {
+  if (SERVER) {
+    const toFlip = [...new Set([...ids, ...Object.keys(WATCHED)])].filter(id => ids.has(id) !== !!WATCHED[id]);
+    await Promise.all(toFlip.map(id => fetch('api/toggle/' + id, { method: 'POST' })));
+    for (const id of toFlip) { if (ids.has(id)) WATCHED[id] = true; else delete WATCHED[id]; }
+  } else {
+    WATCHED = Object.fromEntries([...ids].map(id => [id, true]));
+    localStorage.setItem('watched', JSON.stringify(WATCHED));
+  }
+}
+function importData() {
+  const input = document.createElement('input');
+  input.type = 'file'; input.accept = 'application/json,.json';
+  input.onchange = async () => {
+    const file = input.files[0];
+    if (!file) return;
+    let x;
+    try { x = JSON.parse(await file.text()); if (!x.hidden && !x.removed && !x.watched) throw 0; }
+    catch { return alert('That file is not a Draconia export.'); }
+    const merge = confirm('Import: OK = merge with what is already on this device, Cancel = replace everything on this device.');
+    if (merge) { Object.assign(HID, x.hidden || {}); Object.assign(REMOVED, x.removed || {}); }
+    else { for (const k in HID) delete HID[k]; Object.assign(HID, x.hidden || {}); for (const k in REMOVED) delete REMOVED[k]; Object.assign(REMOVED, x.removed || {}); }
+    save();
+    const impWatched = Object.keys(x.watched || {});
+    await setWatchedIds(merge ? new Set([...Object.keys(WATCHED), ...impWatched]) : new Set(impWatched));
+    if (x.cw !== undefined) { CLICKWATCH = !!x.cw; localStorage.setItem('cw', CLICKWATCH ? '1' : ''); document.querySelector('form').cw.checked = CLICKWATCH; }
+    alert('Import complete.');
+    recomputeVids(); renderHidList(); build();
+  };
+  input.click();
 }
 function unhideChannel(url) { delete HID[url]; save(); location.reload(); }
 function unhideAll() { if (!confirm('Unhide all channels?')) return; for (const k in HID) delete HID[k]; save(); location.reload(); }

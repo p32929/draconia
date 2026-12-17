@@ -1,6 +1,25 @@
 {
   "videos": [
     {
+      "id": "mL5yJrbaYac",
+      "title": "LIVE: making Malfoid with AI 🐍 faster! (Spoilers) | with Vidu 2026-12-18 00:05",
+      "channel": "schmede_AI",
+      "channelUrl": "https://www.youtube.com/channel/UCA5wRJq4rRjF8oh9V0ytWng",
+      "handle": "@schmede_AI",
+      "subscribers": 32000,
+      "duration": null,
+      "uploaded": "2026-12-17T18:05:19.000Z",
+      "history": [
+        {
+          "date": "2026-12-18",
+          "views": 706,
+          "likes": 75,
+          "comments": null
+        }
+      ],
+      "fetched": "2026-12-18"
+    },
+    {
       "id": "mfL9AAC3rBY",
       "title": "LIVE: making Malfoid with AI 🐍 time to get serious (Spoilers) | with Vidu",
       "channel": "schmede_AI",
@@ -142371,7 +142390,7 @@
       ]
     }
   ],
-  "updated": "2026-12-17T19:59:51.000Z",
+  "updated": "2026-12-17T20:05:09.000Z",
   "channels": {
     "https://www.youtube.com/channel/UC8ZFjwP46BoXvvtRTWoHnfw": {
       "handle": "@zackyo",

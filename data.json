@@ -1,6 +1,25 @@
 {
   "videos": [
     {
+      "id": "i6ZijWhiHbA",
+      "title": "\"Only a Dream\" | Malfoid (Bonus)",
+      "channel": "Dracaena Malfoy | Malfoid",
+      "channelUrl": "https://www.youtube.com/channel/UCQCPsoDZe84ZF41ZduTD2fg",
+      "handle": "@dracaena-malfoy",
+      "subscribers": 3960,
+      "duration": "1:08",
+      "uploaded": "2026-12-18T18:00:18.000Z",
+      "history": [
+        {
+          "date": "2026-12-18",
+          "views": 847,
+          "likes": 150,
+          "comments": 10
+        }
+      ],
+      "fetched": "2026-12-18"
+    },
+    {
       "id": "kJ_l9jnHc_o",
       "title": "She used to make fun of him. He simply offered her a handkerchief 🤧",
       "channel": "Malfoy Tales",
@@ -145666,7 +145685,7 @@
       ]
     }
   ],
-  "updated": "2026-12-18T19:14:00.000Z",
+  "updated": "2026-12-18T19:20:23.000Z",
   "channels": {
     "https://www.youtube.com/channel/UC8ZFjwP46BoXvvtRTWoHnfw": {
       "handle": "@zackyo",
@@ -151962,6 +151981,10 @@
     },
     "https://www.youtube.com/channel/UCggbxGy0Qi4XnKtZYl2zD-g": {
       "handle": "@SoftManAI",
+      "checked": "2026-12-18"
+    },
+    "https://www.youtube.com/channel/UCQCPsoDZe84ZF41ZduTD2fg": {
+      "handle": "@dracaena-malfoy",
       "checked": "2026-12-18"
     }
   }

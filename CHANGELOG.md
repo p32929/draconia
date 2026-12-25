@@ -2,6 +2,12 @@
 
 All notable changes to Draconia, newest first. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Draconia has no version numbers, so changes are grouped by date.
 
+## 2026-12-25
+
+### Added
+
+- 1,059 more videos, and missing details filled in for 40 entries (9,169 videos from 582 channels in total). Many are videos whose titles never name Draconia but whose tags or descriptions do.
+
 ## 2026-12-22
 
 ### Added

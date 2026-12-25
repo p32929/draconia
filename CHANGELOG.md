@@ -6,7 +6,7 @@ All notable changes to Draconia, newest first. The format follows [Keep a Change
 
 ### Added
 
-- 1,059 more videos, and missing details filled in for 40 entries (9,169 videos from 582 channels in total). Many are videos whose titles never name Draconia but whose tags or descriptions do.
+- 1,060 more videos, and missing details filled in for 43 entries (9,170 videos from 582 channels in total). Many are videos whose titles never name Draconia but whose tags or descriptions do.
 
 ## 2026-12-22
 

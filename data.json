@@ -1,6 +1,25 @@
 {
   "videos": [
     {
+      "id": "odSsRAMHW-M",
+      "title": "Winter Malfoy × Muzan Voldemort",
+      "channel": "Visions of Past and Future",
+      "channelUrl": "https://www.youtube.com/channel/UCjhokwZ51Xu9oUu7XceOLlw",
+      "handle": "@visions91",
+      "subscribers": 1530,
+      "duration": null,
+      "uploaded": "2026-10-22T00:00:00.000Z",
+      "history": [
+        {
+          "date": "2026-12-25",
+          "views": 190,
+          "likes": 6,
+          "comments": null
+        }
+      ],
+      "fetched": "2026-12-25"
+    },
+    {
       "id": "ziptHiF4yoU",
       "title": "Malfoid 💚 Christmas for Two #malfoid",
       "channel": "Inspo",
@@ -46440,15 +46459,18 @@
       "channel": "ROH & WHY",
       "channelUrl": "https://www.youtube.com/channel/UCb09hfLKfF8ZdjaINxOuIwQ",
       "handle": "@ROHANDWHY",
-      "subscribers": null,
+      "subscribers": 630,
       "duration": null,
+      "uploaded": "2026-11-29T00:00:00.000Z",
       "history": [
         {
-          "date": "2026-12-17",
-          "views": null
+          "date": "2026-12-25",
+          "views": 749,
+          "likes": 17,
+          "comments": 1
         }
       ],
-      "fetched": null
+      "fetched": "2026-12-25"
     },
     {
       "id": "q74OJP_YR-0",
@@ -116017,15 +116039,25 @@
       "title": "Malfoid's Growth Journey #Malfoid #TSMalfoy #HarryPotter #GlowUp #GrowingUp",
       "channel": "Studio InJae",
       "channelUrl": "https://www.youtube.com/channel/UCM0xrWRAM6vqKKnug0UWo8g",
+      "handle": "@StudioInJae",
+      "subscribers": 658,
       "duration": null,
+      "uploaded": "2026-10-16T00:00:00.000Z",
       "history": [
         {
           "date": "2026-11-19",
           "views": 414,
           "likes": null,
           "comments": null
+        },
+        {
+          "date": "2026-12-25",
+          "views": 432,
+          "likes": 7,
+          "comments": 1
         }
-      ]
+      ],
+      "fetched": "2026-12-25"
     },
     {
       "id": "mD7brODrjjQ",
@@ -136362,15 +136394,25 @@
       "title": "POV: Female Draco asks you out 💚",
       "channel": "Wibu Lên Đồ",
       "channelUrl": "https://www.youtube.com/channel/UCK_pQBBvjZBnmcyPKuYVEPw",
+      "handle": "@wibulendo",
+      "subscribers": 2470,
       "duration": null,
+      "uploaded": "2026-11-16T00:00:00.000Z",
       "history": [
         {
           "date": "2026-11-19",
           "views": 17,
           "likes": null,
           "comments": null
+        },
+        {
+          "date": "2026-12-25",
+          "views": 186,
+          "likes": 5,
+          "comments": null
         }
-      ]
+      ],
+      "fetched": "2026-12-25"
     },
     {
       "id": "26FxWwJkFSU",
@@ -176202,7 +176244,7 @@
       ]
     }
   ],
-  "updated": "2026-12-25T13:31:25.000Z",
+  "updated": "2026-12-25T13:35:12.000Z",
   "channels": {
     "https://www.youtube.com/channel/UC8ZFjwP46BoXvvtRTWoHnfw": {
       "handle": "@zackyo",

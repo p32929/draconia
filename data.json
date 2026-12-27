@@ -1,6 +1,937 @@
 {
   "videos": [
     {
+      "id": "IW3kMwb1DIQ",
+      "title": "The Boathouse",
+      "channel": "JustanOnion",
+      "channelUrl": "https://www.youtube.com/channel/UCtFHSh25NAIKZAs-MbhlRzQ",
+      "handle": "@JustanOnion12",
+      "subscribers": 792,
+      "duration": "1:52",
+      "uploaded": "2026-12-27T10:20:49.000Z",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "views": 15,
+          "likes": 2,
+          "comments": null
+        }
+      ],
+      "fetched": "2026-12-27"
+    },
+    {
+      "id": "KjgvSNpHDSY",
+      "title": "EP1: The Forgotten Hour #harrypotter #malfoid #series #dailyvlog #vlog #movie",
+      "channel": "Draconia Malfoy",
+      "channelUrl": "https://www.youtube.com/channel/UC_vb4t5arWd1DhTcxPuiN7A",
+      "handle": "@MalfoidVlog",
+      "subscribers": 6230,
+      "duration": "1:30",
+      "uploaded": "2026-12-27T10:17:42.000Z",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "views": 83,
+          "likes": 15,
+          "comments": null
+        }
+      ],
+      "fetched": "2026-12-27"
+    },
+    {
+      "id": "6-kUTT0Ft50",
+      "title": "Your Move — Malfoy Couldn't Give Harry the Note. Two Tiny Figures Did.",
+      "channel": "Anon Media.",
+      "channelUrl": "https://www.youtube.com/channel/UCYYbMHDnvS-NZ0C4MP8MErA",
+      "handle": "@anonmedialab",
+      "subscribers": 386,
+      "duration": "0:45",
+      "uploaded": "2026-12-27T10:00:12.000Z",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "views": 0,
+          "likes": null,
+          "comments": null
+        }
+      ],
+      "fetched": "2026-12-27"
+    },
+    {
+      "id": "1IkVYy2UpKo",
+      "title": "Draconia & Harry Where our worlds meet Chapter 2 EP-4 말포이 & 해리 - 우리의 세상이 만나는 곳 Chapter 2 EP-4",
+      "channel": "낭만 한조각",
+      "channelUrl": "https://www.youtube.com/channel/UC-uX4GA7zwxkgPvKL9otEPQ",
+      "handle": "@낭만한조각",
+      "subscribers": 505,
+      "duration": "1:51",
+      "uploaded": "2026-12-27T09:00:06.000Z",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "views": 38,
+          "likes": 8,
+          "comments": null
+        }
+      ],
+      "fetched": "2026-12-27"
+    },
+    {
+      "id": "kj2c-RLQzwE",
+      "title": "Draconia takes a big ride on Harrys Bike",
+      "channel": "Skeletor",
+      "channelUrl": "https://www.youtube.com/channel/UCxQRwRzvSZVyHNq6QDqzsSQ",
+      "handle": "@SkeletorTclaws",
+      "subscribers": 2380,
+      "duration": "0:51",
+      "uploaded": "2026-12-27T08:49:36.000Z",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "views": 136,
+          "likes": 28,
+          "comments": 10
+        }
+      ],
+      "fetched": "2026-12-27"
+    },
+    {
+      "id": "RNErkR65DmU",
+      "title": "Female Malfoy Tried to Expose Harry's New Broom",
+      "channel": "kd creates",
+      "channelUrl": "https://www.youtube.com/channel/UCaW5hecCJTFzbCZ7lDd7Qyg",
+      "handle": "@kdcreates-d6b",
+      "subscribers": 153,
+      "duration": "10:03",
+      "uploaded": "2026-12-27T08:28:27.000Z",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "views": 4,
+          "likes": null,
+          "comments": null
+        }
+      ],
+      "fetched": "2026-12-27"
+    },
+    {
+      "id": "jSZnWKvIR-4",
+      "title": "다음엔 나를 잡아",
+      "channel": "MalfoyTime",
+      "channelUrl": "https://www.youtube.com/channel/UClXuYha44shlxHO-uLEtQaA",
+      "handle": "@ShortTime-구독",
+      "subscribers": 8130,
+      "duration": "0:28",
+      "uploaded": "2026-12-27T08:09:05.000Z",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "views": 31,
+          "likes": null,
+          "comments": null
+        }
+      ],
+      "fetched": "2026-12-27"
+    },
+    {
+      "id": "XsVcZMxiXBk",
+      "title": "[Slides] Harry Potter Listed Me as His Emergency Contact | Winter Malfoy",
+      "channel": "Visions of Past and Future",
+      "channelUrl": "https://www.youtube.com/channel/UCjhokwZ51Xu9oUu7XceOLlw",
+      "handle": "@visions91",
+      "subscribers": 1560,
+      "duration": "10:00",
+      "uploaded": "2026-12-27T07:46:23.000Z",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "views": 414,
+          "likes": 41,
+          "comments": 6
+        }
+      ],
+      "fetched": "2026-12-27"
+    },
+    {
+      "id": "y-KRTA3ZnzM",
+      "title": "Harry Potter vs. Draconia — It Started With One Snowball ❄️",
+      "channel": "emma_studio99",
+      "channelUrl": "https://www.youtube.com/channel/UCPXcc8uBr5w0bW1vBkXJmrg",
+      "handle": "@emmastudio99",
+      "subscribers": 11900,
+      "duration": "8:08",
+      "uploaded": "2026-12-27T06:57:27.000Z",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "views": 1337,
+          "likes": 122,
+          "comments": 6
+        }
+      ],
+      "fetched": "2026-12-27"
+    },
+    {
+      "id": "9sUE3XnuQ5I",
+      "title": "FOYEGE x VDC | Draconia Malfoy: three letter | EP7",
+      "channel": "VDC AIGC",
+      "channelUrl": "https://www.youtube.com/channel/UCYB_PxsrBFPSKVUJ__FGI5A",
+      "handle": "@Vdcaigc",
+      "subscribers": 1630,
+      "duration": "8:04",
+      "uploaded": "2026-12-27T06:36:38.000Z",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "views": 361,
+          "likes": 63,
+          "comments": 11
+        }
+      ],
+      "fetched": "2026-12-27"
+    },
+    {
+      "id": "vrQ0LhF6wcM",
+      "title": "Winter Holidays After the Yule Ball | Malfoid x Harry",
+      "channel": "Draconia Malfoid",
+      "channelUrl": "https://www.youtube.com/channel/UCZnTtMVs6Eg5syEvqlxD-gA",
+      "handle": "@DraconiaMalfoid",
+      "subscribers": 8980,
+      "duration": "8:25",
+      "uploaded": "2026-12-27T05:38:57.000Z",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "views": 8503,
+          "likes": 479,
+          "comments": 36
+        }
+      ],
+      "fetched": "2026-12-27"
+    },
+    {
+      "id": "F4vRvhC6vXs",
+      "title": "Harry Potter & Fem Malfoy S3E4: Sirius Buys Her 72 Hours",
+      "channel": "Draconia Malfoy",
+      "channelUrl": "https://www.youtube.com/channel/UC1ofyE6RJSpL557m5R2D1mA",
+      "handle": "@Draconia-Malfoy-ts",
+      "subscribers": 331000,
+      "duration": "3:39",
+      "uploaded": "2026-12-27T05:00:08.000Z",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "views": 2379,
+          "likes": 120,
+          "comments": 17
+        }
+      ],
+      "fetched": "2026-12-27"
+    },
+    {
+      "id": "oLLyAeKNQo8",
+      "title": "[4k|CC] Obliviate Part3 : Find me | Across Time Bound By Love | Foyege Malfoy universe | War Chapter",
+      "channel": "MSF:2049",
+      "channelUrl": "https://www.youtube.com/channel/UCfOPvqHYxQEhccZqR7RPTdQ",
+      "handle": "@MSF2049",
+      "subscribers": 2170,
+      "duration": "7:21",
+      "uploaded": "2026-12-27T04:56:01.000Z",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "views": 824,
+          "likes": 156,
+          "comments": 20
+        }
+      ],
+      "fetched": "2026-12-27"
+    },
+    {
+      "id": "4TEz-hHhF6s",
+      "title": "Ginny warns Malfoid...",
+      "channel": "marcusran",
+      "channelUrl": "https://www.youtube.com/channel/UCJ0emE3mM3MVZINbSWD__SA",
+      "handle": "@Mike-kant",
+      "subscribers": 1330,
+      "duration": "1:27",
+      "uploaded": "2026-12-27T04:28:43.000Z",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "views": 4520,
+          "likes": 351,
+          "comments": 33
+        }
+      ],
+      "fetched": "2026-12-27"
+    },
+    {
+      "id": "6MZQ4mKrQfc",
+      "title": "[acg阿伦] Harry's POV: I'm Sorry, This Is the Only Way… #malfoid #Malfoy #MalfoyGirl #HarryPotter",
+      "channel": "Beyond4AI",
+      "channelUrl": "https://www.youtube.com/channel/UCgsWA0LuCaso9Zya3b7N5Qw",
+      "handle": "@Beyond4AI",
+      "subscribers": 293,
+      "duration": "4:24",
+      "uploaded": "2026-12-27T03:20:02.000Z",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "views": 57,
+          "likes": 8,
+          "comments": null
+        }
+      ],
+      "fetched": "2026-12-27"
+    },
+    {
+      "id": "gzuFiIVmxOA",
+      "title": "A Very Happy Merry Christmas Special To Viewers By Draconia x Harry And Her Friends",
+      "channel": "Feng",
+      "channelUrl": "https://www.youtube.com/channel/UC8PPlFHzahwNU0inmxw3jNA",
+      "handle": "@Feng-q3s",
+      "subscribers": 72,
+      "duration": "0:30",
+      "uploaded": "2026-12-27T02:36:58.000Z",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "views": 44,
+          "likes": 15,
+          "comments": null
+        }
+      ],
+      "fetched": "2026-12-27"
+    },
+    {
+      "id": "nWoRVdbGgiE",
+      "title": "Malfoid's Hogwarts Chronicles EP15 - Chamber of Secrets VII - Whispers Among the Ruins",
+      "channel": "Azzamatic",
+      "channelUrl": "https://www.youtube.com/channel/UCmFaerg1d2Res4do2fib4OA",
+      "handle": "@azzamatic4190",
+      "subscribers": 731,
+      "duration": "2:48",
+      "uploaded": "2026-12-27T02:25:06.000Z",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "views": 222,
+          "likes": 25,
+          "comments": 4
+        }
+      ],
+      "fetched": "2026-12-27"
+    },
+    {
+      "id": "xLB2ehzhA34",
+      "title": "Fate Tore Harry Potter’s Family Apart, but Love Brought Them Back Together",
+      "channel": "EpicVerse傳奇影域 ",
+      "channelUrl": "https://www.youtube.com/channel/UCn9XEezyTZ9HmLxLhirmjqw",
+      "handle": "@epicverse1222",
+      "subscribers": 14600,
+      "duration": "2:54",
+      "uploaded": "2026-12-27T01:21:10.000Z",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "views": 542,
+          "likes": 21,
+          "comments": null
+        }
+      ],
+      "fetched": "2026-12-27"
+    },
+    {
+      "id": "owGpq3UNBWQ",
+      "title": "Harry Potter’s Unexpected Romance with His Rival | The Tsundere Lady Malfoy EP 1–24 Compilation",
+      "channel": "EpicVerse傳奇影域 ",
+      "channelUrl": "https://www.youtube.com/channel/UCn9XEezyTZ9HmLxLhirmjqw",
+      "handle": "@epicverse1222",
+      "subscribers": 14600,
+      "duration": "47:44",
+      "uploaded": "2026-12-27T01:07:27.000Z",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "views": 1691,
+          "likes": 116,
+          "comments": 2
+        }
+      ],
+      "fetched": "2026-12-27"
+    },
+    {
+      "id": "YaWyTxUMukA",
+      "title": "Draconia Bought Him a Velvet Blanket. He Wanted the Box. 📦 #draconia#enemiestolovers#malfoid#shorts",
+      "channel": "SquibSquab",
+      "channelUrl": "https://www.youtube.com/channel/UCPSjNdptNV_wbnO8bA4ikGA",
+      "handle": "@Squib_Squab",
+      "subscribers": 5800,
+      "duration": "0:18",
+      "uploaded": "2026-12-26T23:30:33.000Z",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "views": 3882,
+          "likes": 311,
+          "comments": 10
+        }
+      ],
+      "fetched": "2026-12-27"
+    },
+    {
+      "id": "khgBHvHWNFc",
+      "title": "Draconia Diaries | They Thought They Were Brave…",
+      "channel": "Harry Potter Academy",
+      "channelUrl": "https://www.youtube.com/channel/UCUFDjbKh3EcOYBvheecLXaw",
+      "handle": "@HPAcademy1",
+      "subscribers": 21000,
+      "duration": "0:30",
+      "uploaded": "2026-12-26T23:15:28.000Z",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "views": 243,
+          "likes": 19,
+          "comments": null
+        }
+      ],
+      "fetched": "2026-12-27"
+    },
+    {
+      "id": "Kjr7zyB0jRU",
+      "title": "\"There's no music out here.\" \"We don't need any.\" 🥺💚 | Full Act One out now #shorts",
+      "channel": "tamara lucia clips",
+      "channelUrl": "https://www.youtube.com/channel/UCw5mA9-GXBLn1PklPy4r39g",
+      "handle": "@tamaraluciaclips",
+      "subscribers": 10100,
+      "duration": "0:12",
+      "uploaded": "2026-12-26T23:00:37.000Z",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "views": 3617,
+          "likes": 148,
+          "comments": 2
+        }
+      ],
+      "fetched": "2026-12-27"
+    },
+    {
+      "id": "6nE3TbsCB5M",
+      "title": "Draconia Malfoy Flirts with Harry | Malfoid | Enemies to Lovers | Fantasy Romance #Shorts",
+      "channel": "Vellume Studios",
+      "channelUrl": "https://www.youtube.com/channel/UCRA3b-_rp5UHYpFXN76VDiA",
+      "handle": "@VellumeStudios",
+      "subscribers": 845,
+      "duration": "0:09",
+      "uploaded": "2026-12-26T23:00:24.000Z",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "views": 1700,
+          "likes": 47,
+          "comments": 1
+        }
+      ],
+      "fetched": "2026-12-27"
+    },
+    {
+      "id": "i93ieIHPtmc",
+      "title": "Harry Potter & Fem Malfoy S3E3: The Unsigned Disownment Trap",
+      "channel": "Draconia Malfoy",
+      "channelUrl": "https://www.youtube.com/channel/UC1ofyE6RJSpL557m5R2D1mA",
+      "handle": "@Draconia-Malfoy-ts",
+      "subscribers": 331000,
+      "duration": "3:29",
+      "uploaded": "2026-12-26T06:20:12.000Z",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "views": 6429,
+          "likes": 177,
+          "comments": 11
+        }
+      ],
+      "fetched": "2026-12-27"
+    },
+    {
+      "id": "LXKc7rlYhRQ",
+      "title": "Draconia Malfoy: Mirror of Erised, Forbidden Forest & First Year (DenefitRobZ Collection)",
+      "channel": "MalfoidTV",
+      "channelUrl": "https://www.youtube.com/channel/UC8DKkbODag59BLIR0X3cZ6Q",
+      "handle": "@MalfoidTYTV",
+      "subscribers": 4730,
+      "duration": null,
+      "uploaded": "2026-12-26T00:00:00.000Z",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "views": null,
+          "likes": 1,
+          "comments": null
+        }
+      ],
+      "fetched": "2026-12-27"
+    },
+    {
+      "id": "apEAJEyjKaY",
+      "title": "Harry Potter & Fem Malfoy S3E2: Inspector's Midnight Raid",
+      "channel": "Draconia Malfoy",
+      "channelUrl": "https://www.youtube.com/channel/UC1ofyE6RJSpL557m5R2D1mA",
+      "handle": "@Draconia-Malfoy-ts",
+      "subscribers": 331000,
+      "duration": "3:18",
+      "uploaded": "2026-12-24T15:28:15.000Z",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "views": 3475,
+          "likes": 157,
+          "comments": 5
+        }
+      ],
+      "fetched": "2026-12-27"
+    },
+    {
+      "id": "HFAjxWyuyok",
+      "title": "Malfoy Humiliated in Great Hall, Harry Potter Holds Her Hand | S3E1",
+      "channel": "Draconia Malfoy",
+      "channelUrl": "https://www.youtube.com/channel/UC1ofyE6RJSpL557m5R2D1mA",
+      "handle": "@Draconia-Malfoy-ts",
+      "subscribers": 331000,
+      "duration": "3:18",
+      "uploaded": "2026-12-23T15:21:31.000Z",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "views": 23861,
+          "likes": 524,
+          "comments": 27
+        }
+      ],
+      "fetched": "2026-12-27"
+    },
+    {
+      "id": "u6rt4_FV9sA",
+      "title": "Harry & Malfoy | Betrayed Everyone to Save Him 💔 | S2 EP.01~10",
+      "channel": "Draconia Malfoy",
+      "channelUrl": "https://www.youtube.com/channel/UC1ofyE6RJSpL557m5R2D1mA",
+      "handle": "@Draconia-Malfoy-ts",
+      "subscribers": 331000,
+      "duration": "32:17",
+      "uploaded": "2026-12-18T05:00:24.000Z",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "views": 13532,
+          "likes": 500,
+          "comments": 52
+        }
+      ],
+      "fetched": "2026-12-27"
+    },
+    {
+      "id": "R_54-ZK7bNs",
+      "title": "Harry & Malfoy | Forced to Marry: She Walked Out 💘 | S2 EP.09",
+      "channel": "Draconia Malfoy",
+      "channelUrl": "https://www.youtube.com/channel/UC1ofyE6RJSpL557m5R2D1mA",
+      "handle": "@Draconia-Malfoy-ts",
+      "subscribers": 331000,
+      "duration": "3:52",
+      "uploaded": "2026-12-15T05:00:26.000Z",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "views": 29542,
+          "likes": 573,
+          "comments": 25
+        }
+      ],
+      "fetched": "2026-12-27"
+    },
+    {
+      "id": "yTDd5KywhrM",
+      "title": "Harry & Malfoy | Forced to Marry: The Reversal 💘 | S2 EP.08",
+      "channel": "Draconia Malfoy",
+      "channelUrl": "https://www.youtube.com/channel/UC1ofyE6RJSpL557m5R2D1mA",
+      "handle": "@Draconia-Malfoy-ts",
+      "subscribers": 331000,
+      "duration": "4:47",
+      "uploaded": "2026-12-13T05:00:40.000Z",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "views": 33300,
+          "likes": 495,
+          "comments": 24
+        }
+      ],
+      "fetched": "2026-12-27"
+    },
+    {
+      "id": "G3xZvf0R9vI",
+      "title": "Harry & Malfoy | Caught Stealing Lucius's Ledger 💘 | S2 EP.07",
+      "channel": "Draconia Malfoy",
+      "channelUrl": "https://www.youtube.com/channel/UC1ofyE6RJSpL557m5R2D1mA",
+      "handle": "@Draconia-Malfoy-ts",
+      "subscribers": 331000,
+      "duration": "3:36",
+      "uploaded": "2026-12-11T05:00:27.000Z",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "views": 10266,
+          "likes": 272,
+          "comments": 19
+        }
+      ],
+      "fetched": "2026-12-27"
+    },
+    {
+      "id": "c8r15BB8gOA",
+      "title": "Draco refuses to marry Theodore Nott",
+      "channel": "Draconia Malfoy",
+      "channelUrl": "https://www.youtube.com/channel/UC1ofyE6RJSpL557m5R2D1mA",
+      "handle": "@Draconia-Malfoy-ts",
+      "subscribers": 331000,
+      "duration": "0:23",
+      "uploaded": "2026-12-10T19:47:11.000Z",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "views": 9439,
+          "likes": 144,
+          "comments": 1
+        }
+      ],
+      "fetched": "2026-12-27"
+    },
+    {
+      "id": "a2ML3ExTVWg",
+      "title": "Harry & Malfoy | Forced to Marry: The Secret Key 💘 | S2 EP.06",
+      "channel": "Draconia Malfoy",
+      "channelUrl": "https://www.youtube.com/channel/UC1ofyE6RJSpL557m5R2D1mA",
+      "handle": "@Draconia-Malfoy-ts",
+      "subscribers": 331000,
+      "duration": "3:10",
+      "uploaded": "2026-12-09T05:00:09.000Z",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "views": 14101,
+          "likes": 330,
+          "comments": 23
+        }
+      ],
+      "fetched": "2026-12-27"
+    },
+    {
+      "id": "yXEvnZYZPcY",
+      "title": "Harry & Malfoy | He Stole Her Engagement Dance 💘 | S2 EP.05",
+      "channel": "Draconia Malfoy",
+      "channelUrl": "https://www.youtube.com/channel/UC1ofyE6RJSpL557m5R2D1mA",
+      "handle": "@Draconia-Malfoy-ts",
+      "subscribers": 331000,
+      "duration": "3:37",
+      "uploaded": "2026-12-07T05:00:38.000Z",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "views": 14802,
+          "likes": 361,
+          "comments": 20
+        }
+      ],
+      "fetched": "2026-12-27"
+    },
+    {
+      "id": "ndLmwxFxXmE",
+      "title": "Harry & Malfoy | Forced to Marry: \"I Accept.\" 💘 | S2 EP.01~04",
+      "channel": "Draconia Malfoy",
+      "channelUrl": "https://www.youtube.com/channel/UC1ofyE6RJSpL557m5R2D1mA",
+      "handle": "@Draconia-Malfoy-ts",
+      "subscribers": 331000,
+      "duration": "10:13",
+      "uploaded": "2026-12-05T05:00:33.000Z",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "views": 24301,
+          "likes": 424,
+          "comments": 40
+        }
+      ],
+      "fetched": "2026-12-27"
+    },
+    {
+      "id": "IQmX68jtZNw",
+      "title": "Harry & Malfoy | Forced to Marry, Only He Knew 💘 | S2 EP.03",
+      "channel": "Draconia Malfoy",
+      "channelUrl": "https://www.youtube.com/channel/UC1ofyE6RJSpL557m5R2D1mA",
+      "handle": "@Draconia-Malfoy-ts",
+      "subscribers": 331000,
+      "duration": "2:21",
+      "uploaded": "2026-12-03T14:04:32.000Z",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "views": 6309,
+          "likes": 188,
+          "comments": 16
+        }
+      ],
+      "fetched": "2026-12-27"
+    },
+    {
+      "id": "-Xz5i_uBkhE",
+      "title": "malfoid | Make Harry Fall for Me S2 💘 | EP.02 Betrothal Trap",
+      "channel": "Draconia Malfoy",
+      "channelUrl": "https://www.youtube.com/channel/UC1ofyE6RJSpL557m5R2D1mA",
+      "handle": "@Draconia-Malfoy-ts",
+      "subscribers": 331000,
+      "duration": "2:41",
+      "uploaded": "2026-12-02T14:10:00.000Z",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "views": 3365,
+          "likes": 120,
+          "comments": 9
+        }
+      ],
+      "fetched": "2026-12-27"
+    },
+    {
+      "id": "h1k2xVxmiPA",
+      "title": "Harry & Malfoy | Forced to Marry, Only He Knew 💘| S2 EP.01",
+      "channel": "Draconia Malfoy",
+      "channelUrl": "https://www.youtube.com/channel/UC1ofyE6RJSpL557m5R2D1mA",
+      "handle": "@Draconia-Malfoy-ts",
+      "subscribers": 331000,
+      "duration": "2:42",
+      "uploaded": "2026-12-01T08:41:50.000Z",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "views": 4904,
+          "likes": 146,
+          "comments": 10
+        }
+      ],
+      "fetched": "2026-12-27"
+    },
+    {
+      "id": "e8vEbGgI_js",
+      "title": "Draconia & Harry | The 10-Day Bet (Full Season 1 Movie) | S1 EP.01~10",
+      "channel": "Draconia Malfoy",
+      "channelUrl": "https://www.youtube.com/channel/UC1ofyE6RJSpL557m5R2D1mA",
+      "handle": "@Draconia-Malfoy-ts",
+      "subscribers": 331000,
+      "duration": "16:27",
+      "uploaded": "2026-12-01T05:00:30.000Z",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "views": 10757,
+          "likes": 245,
+          "comments": 9
+        }
+      ],
+      "fetched": "2026-12-27"
+    },
+    {
+      "id": "GxoGaWEg7Tg",
+      "title": "Harry & Malfoy | Make Harry Fall for Me 💘| FINALE EP.10",
+      "channel": "Draconia Malfoy",
+      "channelUrl": "https://www.youtube.com/channel/UC1ofyE6RJSpL557m5R2D1mA",
+      "handle": "@Draconia-Malfoy-ts",
+      "subscribers": 331000,
+      "duration": "1:49",
+      "uploaded": "2026-11-30T22:00:00.000Z",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "views": 10923,
+          "likes": 228,
+          "comments": 16
+        }
+      ],
+      "fetched": "2026-12-27"
+    },
+    {
+      "id": "8f8kEu_9gIM",
+      "title": "Harry & Malfoy | Make Harry Fall for Me 💘: Truth | EP.09",
+      "channel": "Draconia Malfoy",
+      "channelUrl": "https://www.youtube.com/channel/UC1ofyE6RJSpL557m5R2D1mA",
+      "handle": "@Draconia-Malfoy-ts",
+      "subscribers": 331000,
+      "duration": "1:25",
+      "uploaded": "2026-11-29T18:00:08.000Z",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "views": 13767,
+          "likes": 234,
+          "comments": 6
+        }
+      ],
+      "fetched": "2026-12-27"
+    },
+    {
+      "id": "f3BytRZEEIM",
+      "title": "Draconia & Harry | The Blizzard Lockdown | S1 EP.08",
+      "channel": "Draconia Malfoy",
+      "channelUrl": "https://www.youtube.com/channel/UC1ofyE6RJSpL557m5R2D1mA",
+      "handle": "@Draconia-Malfoy-ts",
+      "subscribers": 331000,
+      "duration": "1:05",
+      "uploaded": "2026-11-29T09:09:59.000Z",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "views": 8077,
+          "likes": 169,
+          "comments": 5
+        }
+      ],
+      "fetched": "2026-12-27"
+    },
+    {
+      "id": "Ve-km-CNUt8",
+      "title": "Harry & Malfoy | 해리꼬시기: Make Harry Fall for Me 💘| EP.01~07",
+      "channel": "Draconia Malfoy",
+      "channelUrl": "https://www.youtube.com/channel/UC1ofyE6RJSpL557m5R2D1mA",
+      "handle": "@Draconia-Malfoy-ts",
+      "subscribers": 331000,
+      "duration": "12:27",
+      "uploaded": "2026-11-28T04:00:23.000Z",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "views": 20015,
+          "likes": 338,
+          "comments": 17
+        }
+      ],
+      "fetched": "2026-12-27"
+    },
+    {
+      "id": "Neu8CML_1Mk",
+      "title": "Harry & Malfoy | Make Harry Fall for Me 💘: The Scarf | EP.06",
+      "channel": "Draconia Malfoy",
+      "channelUrl": "https://www.youtube.com/channel/UC1ofyE6RJSpL557m5R2D1mA",
+      "handle": "@Draconia-Malfoy-ts",
+      "subscribers": 331000,
+      "duration": "1:50",
+      "uploaded": "2026-11-27T13:00:23.000Z",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "views": 16846,
+          "likes": 234,
+          "comments": 8
+        }
+      ],
+      "fetched": "2026-12-27"
+    },
+    {
+      "id": "dEPP3KBkwr0",
+      "title": "Harry & Malfoy | Make Harry Fall for Me 💘: Snowy Night | EP.05",
+      "channel": "Draconia Malfoy",
+      "channelUrl": "https://www.youtube.com/channel/UC1ofyE6RJSpL557m5R2D1mA",
+      "handle": "@Draconia-Malfoy-ts",
+      "subscribers": 331000,
+      "duration": "1:43",
+      "uploaded": "2026-11-27T00:45:09.000Z",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "views": 5850,
+          "likes": 144,
+          "comments": 8
+        }
+      ],
+      "fetched": "2026-12-27"
+    },
+    {
+      "id": "_SkOl0Vvm64",
+      "title": "Harry & Malfoy | Make Harry Fall for Me 💘: Day 4 | EP.04",
+      "channel": "Draconia Malfoy",
+      "channelUrl": "https://www.youtube.com/channel/UC1ofyE6RJSpL557m5R2D1mA",
+      "handle": "@Draconia-Malfoy-ts",
+      "subscribers": 331000,
+      "duration": "1:45",
+      "uploaded": "2026-11-26T13:40:33.000Z",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "views": 7770,
+          "likes": 124,
+          "comments": 2
+        }
+      ],
+      "fetched": "2026-12-27"
+    },
+    {
+      "id": "d7wPmTgyGO4",
+      "title": "Draconia & Harry | The Secret in the East Vault | S1 EP.03",
+      "channel": "Draconia Malfoy",
+      "channelUrl": "https://www.youtube.com/channel/UC1ofyE6RJSpL557m5R2D1mA",
+      "handle": "@Draconia-Malfoy-ts",
+      "subscribers": 331000,
+      "duration": "1:54",
+      "uploaded": "2026-11-25T22:30:00.000Z",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "views": 6690,
+          "likes": 128,
+          "comments": 7
+        }
+      ],
+      "fetched": "2026-12-27"
+    },
+    {
+      "id": "_Q72IDBfrxE",
+      "title": "Make Harry Fall for Me 💘| EP.02#dreamina #dreaminacreators #malfoid #HarryPotter",
+      "channel": "Draconia Malfoy",
+      "channelUrl": "https://www.youtube.com/channel/UC1ofyE6RJSpL557m5R2D1mA",
+      "handle": "@Draconia-Malfoy-ts",
+      "subscribers": 331000,
+      "duration": "1:41",
+      "uploaded": "2026-11-25T17:32:36.000Z",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "views": 5851,
+          "likes": 118,
+          "comments": 6
+        }
+      ],
+      "fetched": "2026-12-27"
+    },
+    {
+      "id": "q2p_6M2lQGs",
+      "title": "malfoid | 해리꼬시기: Make Harry Fall for Me 💘| EP.01",
+      "channel": "Draconia Malfoy",
+      "channelUrl": "https://www.youtube.com/channel/UC1ofyE6RJSpL557m5R2D1mA",
+      "handle": "@Draconia-Malfoy-ts",
+      "subscribers": 331000,
+      "duration": "2:07",
+      "uploaded": "2026-11-24T15:28:18.000Z",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "views": 14830,
+          "likes": 268,
+          "comments": 26
+        }
+      ],
+      "fetched": "2026-12-27"
+    },
+    {
       "id": "FflXF4s7L68",
       "title": "Slice of Married Life  Draconia x Harry Lovestory #draconia #harry #drarry #lovestory",
       "channel": "Arjake Tabugader",
@@ -43447,15 +44378,18 @@
       "channel": "穿衣有型",
       "channelUrl": "https://www.youtube.com/channel/UC74JF2556hAbP06KaUW5ccQ",
       "handle": "@he0244",
-      "subscribers": null,
-      "duration": null,
+      "subscribers": 20000,
+      "duration": "0:54",
+      "uploaded": "2026-12-27T04:00:10.000Z",
       "history": [
         {
-          "date": "2026-12-17",
-          "views": null
+          "date": "2026-12-27",
+          "views": 390,
+          "likes": 52,
+          "comments": null
         }
       ],
-      "fetched": null
+      "fetched": "2026-12-27"
     },
     {
       "id": "aKfU5yUwuWc",
@@ -183619,7 +184553,7 @@
       ]
     }
   ],
-  "updated": "2026-12-26T23:05:25.000Z",
+  "updated": "2026-12-27T10:34:52.000Z",
   "channels": {
     "https://www.youtube.com/channel/UC8ZFjwP46BoXvvtRTWoHnfw": {
       "handle": "@zackyo",
@@ -190035,6 +190969,10 @@
     },
     "https://www.youtube.com/channel/UC7L8pV79S7ULtpUkqnZ1fIg": {
       "handle": "@TheHiddenChapterEN",
+      "checked": "2026-12-27"
+    },
+    "https://www.youtube.com/channel/UC1ofyE6RJSpL557m5R2D1mA": {
+      "handle": "@Draconia-Malfoy-ts",
       "checked": "2026-12-27"
     }
   }

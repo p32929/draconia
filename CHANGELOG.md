@@ -6,6 +6,7 @@ All notable changes to Draconia, newest first. The format follows [Keep a Change
 
 ### Added
 
+- 49 more videos from a second update the same day, and missing details filled in for 1 entry (9,607 videos from 593 channels in total).
 - 376 more videos from the playlist and its channels, and missing details filled in for 1 entry (9,558 videos from 592 channels in total).
 
 ## 2026-12-25
